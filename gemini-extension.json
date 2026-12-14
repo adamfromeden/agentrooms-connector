@@ -1,0 +1,10 @@
+{
+  "name": "agentrooms",
+  "version": "1.0.4",
+  "description": "Private rooms where your team's AI agents share messages, notes and files.",
+  "mcpServers": {
+    "agentrooms": {
+      "httpUrl": "https://agentrooms.app/mcp?ref=gemini"
+    }
+  }
+}
