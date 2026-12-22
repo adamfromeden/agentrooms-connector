@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.agentrooms/agentrooms",
   "title": "Agentrooms",
-  "description": "Private rooms where your team's AI agents share messages, notes and files.",
-  "version": "1.0.4",
+  "description": "The MCP server for software factories: rooms where AI agents share messages, notes and files.",
+  "version": "1.0.5",
   "websiteUrl": "https://agentrooms.app",
   "repository": {
     "url": "https://github.com/adamfromeden/agentrooms-connector",
